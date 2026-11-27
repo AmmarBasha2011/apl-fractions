@@ -1,0 +1,16 @@
+{
+  "name": "fractions",
+  "version": "1.0.0",
+  "title": "مكتبة fractions للغة APL",
+  "description": "كلمات عربية إضافية للغة APL (fractions).",
+  "entry": "fractions_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fractions"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fractions"
+}
