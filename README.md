@@ -28,6 +28,7 @@
 | `حد_المقام` | `limit_denominator` | دالة/خاصية |
 | `بسط_كسر` | `numerator` | خاصية |
 | `مقام_كسر` | `denominator` | خاصية |
+| `من_عددين` | `fractions.Fraction` | دالة |
 
 ## الملفات
 

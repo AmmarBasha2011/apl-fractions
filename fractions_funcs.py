@@ -7,6 +7,7 @@ FRACTIONS_FUNCS = {
     "كسر": "fractions.Fraction",
     "قيمة_كسر": "_apl_fraction_value",
     "مقلوب_كسر": "_apl_fraction_recip",
+    "من_عددين": "fractions.Fraction",
 }
 
 FRACTIONS_PATTERN = r"(?<![\w.\u0600-\u06FF])(" + "|".join(sorted(FRACTIONS_FUNCS.keys(), key=len, reverse=True)) + r")\s*\("
